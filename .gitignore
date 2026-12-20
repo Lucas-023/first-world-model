@@ -1,11 +1,21 @@
+# Ignore everything by default, then allow source, figures and docs
 *
-
 !*/
-
 !*.py
-
 !*.png
-
-!requirements.txt
-
 !*.sh
+!*.md
+!*.tex
+!*.pdf
+!requirements.txt
+!.gitignore
+!LICENSE
+
+# Never commit these
+__pycache__/
+*.pyc
+runs/
+*.pt
+*.zip
+*.npz
+dataset*/

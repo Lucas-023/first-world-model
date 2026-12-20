@@ -16,8 +16,8 @@ Os arquivos ficam em:
         ...
 
 Uso:
-    python collect.py --model_path models/best_model.zip --n_episodes 500
-    python collect.py --model_path agente_coleta/ppo_carracing_final.zip --n_episodes 200 --epsilon 0.05
+    python agente_coleta/coleta.py --model_path models/best_model.zip --n_episodes 500
+    python agente_coleta/coleta.py --model_path agente_coleta/ppo_carracing_final.zip --n_episodes 200 --epsilon 0.05
 """
 
 import argparse

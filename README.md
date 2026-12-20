@@ -48,6 +48,8 @@ models/dynamics/    GPT world model: training, inference, rollout evaluation
 models/policy/      policy training inside the dream + real-env evaluation (WIP)
 extract_tokens.py   encode collected frames into token datasets
 results/            figures, slides, codebook analysis
+*.sh                VM helper scripts (evaluation suite, experiment runs)
+legacy/             early Atari/Pong experiments and one-off scripts (not maintained)
 ```
 
 ## Running it
